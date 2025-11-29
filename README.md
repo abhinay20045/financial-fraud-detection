@@ -116,6 +116,16 @@ To install the Financial Fraud Detection System, follow these steps:
 
 ---
 
+## 📖 Usage
+
+To use the Financial Fraud Detection System, follow these steps:
+
+1. Ensure the application is running by executing `docker-compose up`.
+2. Send transaction data to the Producer Service via the appropriate API endpoint.
+3. Monitor the Fraud Detection Service for flagged transactions through the Grafana Dashboard.
+
+---
+
 ## 🤝 Contribution Guidelines
 
 We welcome contributions! Please follow these steps:
