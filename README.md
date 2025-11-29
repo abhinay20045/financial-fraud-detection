@@ -74,3 +74,44 @@ A distributed, real-time **Financial Fraud Detection System** designed to identi
 ```bash
 git clone https://github.com/your-username/financial-fraud-detection.git
 cd financial-fraud-detection
+```
+
+### **2️⃣ Install Dependencies**
+Make sure you have [Maven](https://maven.apache.org/install.html) installed. Run the following command to install the necessary dependencies:
+```bash
+mvn clean install
+```
+
+### **3️⃣ Configure Environment Variables**
+Create a `.env` file in the root directory and configure the following variables:
+```
+KAFKA_BROKER=localhost:9092
+REDIS_HOST=localhost
+POSTGRES_HOST=localhost
+POSTGRES_DB=fraud_detection
+POSTGRES_USER=your_user
+POSTGRES_PASSWORD=your_password
+```
+
+### **4️⃣ Run the Application**
+You can run the application using Docker Compose:
+```bash
+docker-compose up
+```
+
+### **5️⃣ Access the Services**
+- **Fraud Detection Service**: `http://localhost:8080`
+- **Grafana Dashboard**: `http://localhost:3000` (default credentials: admin/admin)
+
+---
+
+## 🤝 Contribution Guidelines
+
+We welcome contributions! Please follow these steps:
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/YourFeature`).
+3. Make your changes and commit them (`git commit -m 'Add some feature'`).
+4. Push to the branch (`git push origin feature/YourFeature`).
+5. Open a pull request.
+
+Thank you for your interest in contributing to the Financial Fraud Detection System!
