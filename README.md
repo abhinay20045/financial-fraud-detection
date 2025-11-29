@@ -105,6 +105,17 @@ docker-compose up
 
 ---
 
+## 📦 Installation
+
+To install the Financial Fraud Detection System, follow these steps:
+
+1. Ensure you have Docker and Docker Compose installed on your machine.
+2. Clone the repository as mentioned in the Setup Instructions.
+3. Navigate to the project directory.
+4. Run `docker-compose up` to start all services.
+
+---
+
 ## 🤝 Contribution Guidelines
 
 We welcome contributions! Please follow these steps:
