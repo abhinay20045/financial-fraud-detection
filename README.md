@@ -136,3 +136,19 @@ We welcome contributions! Please follow these steps:
 5. Open a pull request.
 
 Thank you for your interest in contributing to the Financial Fraud Detection System!
+
+---
+
+## 📄 Documentation
+
+### **Installation**
+Follow the installation steps outlined above to set up the system.
+
+### **Usage**
+Refer to the usage section for instructions on how to interact with the system.
+
+### **Contribution**
+Please adhere to the contribution guidelines to ensure a smooth collaboration process.
+
+### **Support**
+For any issues or questions, please open an issue in the repository or contact the maintainers.
