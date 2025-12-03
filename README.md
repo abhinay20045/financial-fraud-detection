@@ -74,3 +74,33 @@ A distributed, real-time **Financial Fraud Detection System** designed to identi
 ```bash
 git clone https://github.com/your-username/financial-fraud-detection.git
 cd financial-fraud-detection
+```
+
+### **2️⃣ Install Dependencies**
+Ensure you have the following installed:
+- Java 17
+- Maven
+- Docker and Docker Compose
+
+### **3️⃣ Build the Project**
+Run the following command to build the project:
+```bash
+mvn clean install
+```
+
+### **4️⃣ Start the Services**
+Use Docker Compose to start all services:
+```bash
+docker-compose up
+```
+
+### **5️⃣ Access the Application**
+Once the services are running, you can access the application at `http://localhost:8080`.
+
+### **6️⃣ Monitor the System**
+Access Grafana at `http://localhost:3000` to visualize metrics. Default credentials are `admin/admin`.
+
+---
+
+## 📄 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
