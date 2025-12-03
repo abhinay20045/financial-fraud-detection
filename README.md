@@ -124,3 +124,8 @@ We welcome contributions! Please follow these steps:
 
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 📜 Project Overview
+This project aims to provide a robust solution for detecting financial fraud in real-time, utilizing a microservices architecture to ensure scalability and maintainability. The system is designed for ease of use and integration, making it suitable for various financial applications.
