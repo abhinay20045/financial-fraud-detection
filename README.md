@@ -102,5 +102,25 @@ Access Grafana at `http://localhost:3000` to visualize metrics. Default credenti
 
 ---
 
+## 📄 Usage Examples
+
+### **Detecting Fraudulent Transactions**
+To test the fraud detection, you can simulate transactions using the Producer Service. Ensure you have the necessary configurations set in `application.yml`.
+
+### **Viewing Metrics**
+After starting the services, navigate to Grafana to view various metrics related to transaction processing and fraud detection.
+
+---
+
+## 🤝 Contribution Guidelines
+We welcome contributions! Please follow these steps:
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/YourFeature`).
+3. Make your changes and commit them (`git commit -m 'Add some feature'`).
+4. Push to the branch (`git push origin feature/YourFeature`).
+5. Open a Pull Request.
+
+---
+
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
